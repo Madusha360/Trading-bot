@@ -1,0 +1,14 @@
+# Core Dependencies
+google-genai>=1.0.0
+pandas>=2.1.0
+ta>=0.11.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+rich>=13.7.0
+
+# Quotex Integration (optional — only needed for live mode)
+# Install manually: pip install git+https://github.com/cleitonleonel/pyquotex.git
+
+# MetaTrader 5 Integration (Windows only, standard asset data feed)
+MetaTrader5>=5.0.45

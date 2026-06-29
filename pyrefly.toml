@@ -1,0 +1,18 @@
+# Pyrefly configuration for the Trading Bot project
+python_version = "3.14"
+python_interpreter = "C:\\Users\\Us\\Desktop\\python trading bot\\.venv\\Scripts\\python.exe"
+
+# Import resolution roots
+search_path = [
+    "C:\\Users\\Us\\Desktop\\python trading bot",
+]
+
+# Where pip-installed packages live
+site_package_path = [
+    "C:\\Users\\Us\\Desktop\\python trading bot\\.venv\\Lib\\site-packages",
+    "C:\\Users\\Us\\AppData\\Roaming\\Python\\Python314\\site-packages",
+    "C:\\Python314\\Lib\\site-packages",
+]
+
+# Exclude everything - we use Pylance/Pyright instead
+project_excludes = ["**/*"]
